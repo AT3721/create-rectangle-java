@@ -1,5 +1,4 @@
-import src.Rectangle;
-
+package src;
 import java.util.Scanner;
 
 public class Main {
